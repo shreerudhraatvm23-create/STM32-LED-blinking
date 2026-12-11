@@ -30,6 +30,7 @@ To interface a digital sensor with an STM32 microcontroller and automatically co
 
 
 ## Program
+~~~
 while (1)
 {
    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, GPIO_PIN_SET);
@@ -41,7 +42,7 @@ while (1)
 	  HAL_Delay(500);
     HAL_Delay(100);
 }
-
+~~~
 ## OUTPUT
 
 <img width="963" height="1280" alt="WhatsApp Image 2026-12-04 at 9 21 36 AM" src="https://github.com/user-attachments/assets/c6fd169c-ff2b-48fd-8fda-75b86fd78ea6" />
